@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王記担仔麵 - 台中太平在地深夜食堂</title>
+    <style>
+        /* 基礎樣式重設 */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Noto Sans TC', sans-serif; }
+        body { background-color: #FAF6F0; color: #1A1A1A; line-height: 1.8; }
+        a { text-decoration: none; color: inherit; }
+        
+        /* 導覽列 */
+        header { background-color: #ffffff; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .logo { font-size: 24px; font-weight: bold; color: #A62B2B; letter-spacing: 2px; }
+        nav a { margin-left: 25px; font-size: 16px; font-weight: 500; transition: color 0.3s; }
+        nav a:hover { color: #A62B2B; }
+
+        /* 主視覺區 */
+        .hero { height: 75vh; background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://unsplash.com') center/cover no-repeat; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #ffffff; text-align: center; padding: 0 20px; }
+        .hero h1 { font-size: 52px; letter-spacing: 4px; margin-bottom: 15px; text-shadow: 2px 2px 4px rgba(0,0,0,0.6); }
+        .hero p { font-size: 22px; letter-spacing: 2px; margin-bottom: 30px; color: #D9A05B; font-weight: bold; }
+        .btn { background-color: #A62B2B; color: #ffffff; padding: 12px 35px; border-radius: 4px; font-size: 16px; font-weight: bold; transition: background 0.3s; box-shadow: 0 4px 6px rgba(0,0,0,0.2); }
+        .btn:hover { background-color: #852222; }
+
+        /* 通用區塊樣式 */
+        section { padding: 80px 10%; text-align: center; }
+        .section-title { font-size: 32px; color: #A62B2B; margin-bottom: 40px; position: relative; letter-spacing: 2px; font-weight: bold; }
+        .section-title::after { content: ''; display: block; width: 50px; height: 3px; background-color: #D9A05B; margin: 15px auto 0; }
+
+        /* 品牌故事 */
+        .story { background-color: #E6DCD0; border-top: 4px solid #A62B2B; border-bottom: 4px solid #A62B2B; }
+        .story-content { max-width: 750px; margin: 0 auto; font-size: 18px; color: #333333; text-align: justify; }
+
+        /* 明星菜單 */
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 20px; }
+        .menu-item { background: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.06); transition: transform 0.3s; border: 1px solid #E6DCD0; }
+        .menu-item:hover { transform: translateY(-5px); }
+        .menu-img { width: 100%; height: 220px; object-fit: cover; }
+        .menu-info { padding: 20px; text-align: left; }
+        .menu-name { font-size: 20px; font-weight: bold; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+        .menu-price { color: #A62B2B; font-size: 22px; }
+        .menu-desc { font-size: 14px; color: #666666; }
+
+        /* 饕客好評 */
+        .reviews { background-color: #ffffff; }
+        .review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .review-card { background: #FAF6F0; padding: 25px; border-radius: 6px; border-left: 5px solid #D9A05B; text-align: left; }
+        .review-text { font-size: 15px; font-style: italic; margin-bottom: 10px; }
+        .review-author { font-size: 14px; font-weight: bold; color: #A62B2B; }
+
+        /* 營業資訊 */
+        .info-container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; text-align: left; }
+        .info-text { flex: 1; min-width: 280px; font-size: 16px; }
+        .info-text p { margin-bottom: 18px; border-bottom: 1px dashed #E6DCD0; padding-bottom: 8px; }
+        .info-text strong { color: #A62B2B; }
+        .info-map { flex: 1; min-width: 320px; height: 350px; border-radius: 8px; overflow: hidden; border: 3px solid #D9A05B; }
+
+        /* 頁尾 */
+        footer { background-color: #1A1A1A; color: #ffffff; padding: 30px; text-align: center; font-size: 14px; letter-spacing: 1px; }
+        footer span { color: #D9A05B; }
+    </style>
+</head>
+<body>
+
+    <!-- 導覽列 -->
+    <header>
+        <div class="logo">王記担仔麵</div>
+        <nav>
+            <a href="#story">深夜故事</a>
+            <a href="#menu">懷舊招牌</a>
+            <a href="#reviews">饕客好評</a>
+            <a href="#info">位置資訊</a>
+        </nav>
+    </header>
+
+    <!-- 主視覺區 -->
+    <section class="hero">
+        <h1>王記担仔麵</h1>
+        <p>台中太平宵夜首選 ╳ 點亮深夜的台式古早味</p>
+        <a href="#menu" class="btn">看看今晚吃什麼</a>
+    </section>
+
+    <!-- 品牌故事 -->
+    <section id="story" class="story">
+        <h2 class="section-title">深夜故事</h2>
+        <div class="story-content">
+            <p>開在台中太平區中山路三段上的「王記担仔麵」，是在地人與附近大學生熱愛的深夜食堂。店內擺設著懷舊感十足的低矮竹藤桌椅，半開放式的親切空間就像鄰家廚房般溫馨。我們專注於將最簡單的油麵拌入香氣濃郁的經典肉燥，並為每一碗麵嚴選附上一隻剝殼鮮蝦，用三十年如一日的溫暖美味，撫慰每一位深夜到訪饕客的胃與心靈。</p>
+        </div>
+    </section>
+
+    <!-- 明星菜單 -->
+    <section id="menu">
+        <h2 class="section-title">懷舊招牌推薦</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img class="menu-img" src="unnamed (3).jpg" alt="經典担仔麵">
+                <div class="menu-info">
+                    <div class="menu-name"><span>招牌担仔麵 (乾/湯)</span><span class="menu-price">$45</span></div>
+                    <p class="menu-desc">醬香濃郁的特製肉燥與Q彈細麵完美融合，每碗皆大方附上經典的剝殼小蝦子，是不可錯過的宵夜餽贈。</p>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img class="menu-img" src="rice.png" alt="經典肉燥飯">
+                <div class="menu-info">
+                    <div class="menu-name"><span>古早味瓜仔肉飯</span><span class="menu-price">$25</span></div>
+                    <p class="menu-desc">熟客才知道的限量隱藏王牌！肥瘦適中的特製瓜仔肉燥鹹甜入味，晚來可就吃不到了。</p>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img class="menu-img" src="unnamed.jpg" alt="鮮美黑白切小菜">
+                <div class="menu-info">
+                    <div class="menu-name"><span>隔間肉與川燙海鮮</span><span class="menu-price">70元~120元</span></div>
+                    <p class="menu-desc">玻璃櫥窗內擺滿每日新鮮海鮮與冷筍、粉腸等各式小菜，最適合搭配特製辣油與三五好友小酌一杯。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 饕客好評 -->
+    <section id="reviews" class="reviews">
+        <h2 class="section-title">饕客真實好評</h2>
+        <div class="review-grid">
+            <div class="review-card">
+                <p class="review-text">「他們的擔仔乾麵醬香夠，麵條Q度煮的剛剛好，簡單卻很愛吃，很多小菜可以點，我每次一定會點的組合就是冷筍加章魚！」</p>
+                <p class="review-author">－ 在地老饕 IG 推薦</p>
+            </div>
+            <div class="review-card">
+                <p class="review-text">「場地乾乾淨淨，竹藤桌椅坐起來很有復古感。加他的特製辣油吃起來意外的很好吃欸，麵好吃，小菜也是！」</p>
+                <p class="review-author">－ Google 商家 5 星評論</p>
+            </div>
+            <div class="review-card">
+                <p class="review-text">「每樣都可以點小份，這樣種類就可以吃很多種，平價又很新鮮！顛峰用餐時間非常多人，難怪吃過的人都會再來吃。」</p>
+                <p class="review-author">－ 宵夜常客評價</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 營業資訊 -->
+    <section id="info" style="background-color: #E6DCD0;">
+        <h2 class="section-title">到訪資訊</h2>
+        <div class="info-container">
+            <div class="info-text">
+                <p><strong>📍 店面地址：</strong>台中市太平區新吉里中山路三段112號</p>
+                <p><strong>📞 聯絡電話：</strong>0912-290-065</p>
+                <p><strong>⏰ 營業時間：</strong><br>週一至週六 18:00 - 凌晨 01:00<br>週日 18:00 - 凌晨 12:30 (深夜宵夜的好幫手)</p>
+                <p><strong>💡 貼心提醒：</strong>店家採現金交易，不接受預訂；顛峰時間人潮眾多需耐心等候，現做美味絕對值得！</p>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer>
+        <p>&copy; 2026 <span>王記擔仔麵</span> 太平總店 版權所有。深夜裡的台式老味道。</p>
+    </footer>
+
+</body>
+</html>
